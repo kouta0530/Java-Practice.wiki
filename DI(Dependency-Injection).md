@@ -9,3 +9,4 @@
 * [DI wikipedia](https://ja.wikipedia.org/wiki/%E4%BE%9D%E5%AD%98%E6%80%A7%E3%81%AE%E6%B3%A8%E5%85%A5)
 * [Dependency Injection(DI) パターン](http://sumikitch.com/blog/2019/02/19/dependency-injection/)
 * [要するに DI って何なのという話](https://nekogata.hatenablog.com/entry/2014/02/13/073043)
+* [DIコンテナ入門](https://backpaper0.github.io/ghosts/dicontainer/#1)
