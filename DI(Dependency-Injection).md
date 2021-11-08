@@ -10,3 +10,4 @@
 * [Dependency Injection(DI) パターン](http://sumikitch.com/blog/2019/02/19/dependency-injection/)
 * [要するに DI って何なのという話](https://nekogata.hatenablog.com/entry/2014/02/13/073043)
 * [DIコンテナ入門](https://backpaper0.github.io/ghosts/dicontainer/#1)
+* [DI・DIコンテナ、ちゃんと理解出来てる・・？](https://qiita.com/ritukiii/items/de30b2d944109521298f)
